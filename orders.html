@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طلباتي - رياح</title>
+    <link rel="stylesheet" href="orders.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>رياح</h2>
+                    <span>للتوصيل السريع</span>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="orders.html" class="active">طلباتي</a></li>
+                    <li><a href="login.html">تسجيل الدخول</a></li>
+                </ul>
+                
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>طلباتي</h1>
+                <p>تابع حالة طلباتك وتاريخ التوصيل</p>
+            </div>
+        </section>
+
+        <!-- Orders Section -->
+        <section class="orders-section">
+            <div class="container">
+                <div class="orders-header">
+                    <h2>قائمة الطلبات</h2>
+                    <div class="orders-stats">
+                        <div class="stat">
+                            <span class="stat-number" id="totalOrders">0</span>
+                            <span class="stat-label">إجمالي الطلبات</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" id="pendingOrders">0</span>
+                            <span class="stat-label">طلبات قيد التنفيذ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="orders-filters">
+                    <button class="filter-btn active" data-filter="all">جميع الطلبات</button>
+                    <button class="filter-btn" data-filter="جديد">جديد</button>
+                    <button class="filter-btn" data-filter="قيد التنفيذ">قيد التنفيذ</button>
+                    <button class="filter-btn" data-filter="مكتمل">مكتمل</button>
+                </div>
+
+                <div class="orders-container" id="ordersContainer">
+                    <!-- Orders will be loaded here -->
+                </div>
+
+                <div class="empty-state" id="emptyState" style="display: none;">
+                    <i class="fas fa-shopping-bag"></i>
+                    <h3>لا توجد طلبات حتى الآن</h3>
+                    <p>ابدأ بطلب أول خدمة توصيل من الصفحة الرئيسية</p>
+                    <a href="index.html" class="btn btn-primary">اطلب الآن</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>رياح</h3>
+                    <p>خدمة التوصيل السريع والموثوق في ليبيا</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>خدماتنا</h4>
+                    <ul>
+                        <li><a href="#">توصيل الطعام</a></li>
+                        <li><a href="#">التسوق</a></li>
+                        <li><a href="#">توصيل الأدوية</a></li>
+                        <li><a href="#">توصيل الهدايا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +218 91 234 5678</li>
+                        <li><i class="fas fa-envelope"></i> info@riyah.ly</li>
+                        <li><i class="fas fa-map-marker-alt"></i> طرابلس، ليبيا</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 رياح. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="orders.js"></script>
+</body>
+</html>

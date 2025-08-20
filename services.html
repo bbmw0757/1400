@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدماتنا - رياح</title>
+    <link rel="stylesheet" href="services.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-wind"></i>
+                    <span>رياح</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="services.html" class="nav-link active">خدماتنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">من نحن</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">اتصل بنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link login-btn">تسجيل الدخول</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">خدمات التوصيل المتميزة</h1>
+            <p class="hero-subtitle">نوصل لك كل ما تحتاجه بسرعة وأمان في جميع أنحاء ليبيا</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <i class="fas fa-clock"></i>
+                    <span class="stat-number">0</span>
+                    <span class="stat-label">دقيقة متوسط التوصيل</span>
+                </div>
+                <div class="stat">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span class="stat-number">0+</span>
+                    <span class="stat-label">منطقة تغطية</span>
+                </div>
+                <div class="stat">
+                    <i class="fas fa-users"></i>
+                    <span class="stat-number">0+</span>
+                    <span class="stat-label">عميل راضي</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-animation">
+            <div class="delivery-truck">
+                <i class="fas fa-truck"></i>
+            </div>
+            <div class="delivery-path"></div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">خدماتنا المتنوعة</h2>
+                <p class="section-subtitle">نقدم مجموعة شاملة من خدمات التوصيل لتلبية جميع احتياجاتك</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Food Delivery -->
+                <div class="service-card" data-category="food">
+                    <div class="service-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="service-title">توصيل الطعام</h3>
+                    <p class="service-description">من أفضل المطاعم والمقاهي في المدينة</p>
+                    <div class="service-features">
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <span>15-30 دقيقة</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-thermometer-half"></i>
+                            <span>طعام ساخن</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>تغليف آمن</span>
+                        </div>
+                    </div>
+                    <div class="service-price">
+                        <span class="price">0 دينار</span>
+                        <span class="price-label">رسوم التوصيل</span>
+                    </div>
+                    <button class="service-btn">اطلب الآن</button>
+                </div>
+
+                <!-- Shopping Delivery -->
+                <div class="service-card" data-category="shopping">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3 class="service-title">توصيل التسوق</h3>
+                    <p class="service-description">من المتاجر والأسواق الكبرى</p>
+                    <div class="service-features">
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <span>30-60 دقيقة</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-weight"></i>
+                            <span>حتى 20 كيلو</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-receipt"></i>
+                            <span>فاتورة مفصلة</span>
+                        </div>
+                    </div>
+                    <div class="service-price">
+                        <span class="price">0 دينار</span>
+                        <span class="price-label">رسوم التوصيل</span>
+                    </div>
+                    <button class="service-btn">اطلب الآن</button>
+                </div>
+
+                <!-- Medicine Delivery -->
+                <div class="service-card" data-category="medicine">
+                    <div class="service-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3 class="service-title">توصيل الأدوية</h3>
+                    <p class="service-description">من الصيدليات المعتمدة</p>
+                    <div class="service-features">
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <span>20-40 دقيقة</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-user-md"></i>
+                            <span>استشارة مجانية</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-lock"></i>
+                            <span>سرية تامة</span>
+                        </div>
+                    </div>
+                    <div class="service-price">
+                        <span class="price">0 دينار</span>
+                        <span class="price-label">رسوم التوصيل</span>
+                    </div>
+                    <button class="service-btn">اطلب الآن</button>
+                </div>
+
+                <!-- Gift Delivery -->
+                <div class="service-card" data-category="gifts">
+                    <div class="service-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3 class="service-title">توصيل الهدايا</h3>
+                    <p class="service-description">هدايا مميزة لأحبائك</p>
+                    <div class="service-features">
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <span>1-2 ساعة</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-ribbon"></i>
+                            <span>تغليف أنيق</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <span>رسالة شخصية</span>
+                        </div>
+                    </div>
+                    <div class="service-price">
+                        <span class="price">0 دينار</span>
+                        <span class="price-label">رسوم التوصيل</span>
+                    </div>
+                    <button class="service-btn">اطلب الآن</button>
+                </div>
+
+                <!-- Express Delivery -->
+                <div class="service-card" data-category="express">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="service-title">التوصيل السريع</h3>
+                    <p class="service-description">توصيل فوري لأي شيء تحتاجه</p>
+                    <div class="service-features">
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <span>10-15 دقيقة</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-motorcycle"></i>
+                            <span>دراجة نارية</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-star"></i>
+                            <span>أولوية قصوى</span>
+                        </div>
+                    </div>
+                    <div class="service-price">
+                        <span class="price">0 دينار</span>
+                        <span class="price-label">رسوم التوصيل</span>
+                    </div>
+                    <button class="service-btn">اطلب الآن</button>
+                </div>
+
+                <!-- Document Delivery -->
+                <div class="service-card" data-category="documents">
+                    <div class="service-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3 class="service-title">توصيل الوثائق</h3>
+                    <p class="service-description">نقل آمن للمستندات المهمة</p>
+                    <div class="service-features">
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <span>45-90 دقيقة</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-signature"></i>
+                            <span>توقيع استلام</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>حماية كاملة</span>
+                        </div>
+                    </div>
+                    <div class="service-price">
+                        <span class="price">0 دينار</span>
+                        <span class="price-label">رسوم التوصيل</span>
+                    </div>
+                    <button class="service-btn">اطلب الآن</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coverage Areas -->
+    <section class="coverage-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">مناطق التغطية</h2>
+                <p class="section-subtitle">نخدم جميع أنحاء ليبيا بشبكة توصيل واسعة</p>
+            </div>
+            
+            <div class="coverage-grid">
+                <div class="coverage-card">
+                    <div class="coverage-icon">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <h3 class="coverage-title">طرابلس الكبرى</h3>
+                    <div class="coverage-areas">
+                        <span class="area">وسط المدينة</span>
+                        <span class="area">تاجوراء</span>
+                        <span class="area">سوق الجمعة</span>
+                        <span class="area">أبو سليم</span>
+                        <span class="area">الحدبة</span>
+                        <span class="area">الأندلس</span>
+                    </div>
+                    <div class="coverage-time">
+                        <i class="fas fa-clock"></i>
+                        <span>متوفر 24/7</span>
+                    </div>
+                </div>
+
+                <div class="coverage-card">
+                    <div class="coverage-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3 class="coverage-title">بنغازي</h3>
+                    <div class="coverage-areas">
+                        <span class="area">وسط بنغازي</span>
+                        <span class="area">الكيش</span>
+                        <span class="area">الصابري</span>
+                        <span class="area">الفويهات</span>
+                        <span class="area">الليثي</span>
+                        <span class="area">الهواري</span>
+                    </div>
+                    <div class="coverage-time">
+                        <i class="fas fa-clock"></i>
+                        <span>6:00 ص - 12:00 م</span>
+                    </div>
+                </div>
+
+                <div class="coverage-card">
+                    <div class="coverage-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3 class="coverage-title">مصراتة</h3>
+                    <div class="coverage-areas">
+                        <span class="area">وسط مصراتة</span>
+                        <span class="area">الغيران</span>
+                        <span class="area">الزروق</span>
+                        <span class="area">طمينة</span>
+                        <span class="area">الدافنية</span>
+                        <span class="area">القرضة</span>
+                    </div>
+                    <div class="coverage-time">
+                        <i class="fas fa-clock"></i>
+                        <span>7:00 ص - 11:00 م</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">أسعار التوصيل</h2>
+                <p class="section-subtitle">أسعار شفافة وعادلة لجميع الخدمات</p>
+            </div>
+            
+            <div class="pricing-table">
+                <div class="pricing-header">
+                    <div class="pricing-col">المسافة</div>
+                    <div class="pricing-col">التوصيل العادي</div>
+                    <div class="pricing-col">التوصيل السريع</div>
+                    <div class="pricing-col">التوصيل الفوري</div>
+                </div>
+                
+                <div class="pricing-row">
+                    <div class="pricing-col distance">أقل من 5 كم</div>
+                    <div class="pricing-col price">0 دينار</div>
+                    <div class="pricing-col price">0 دينار</div>
+                    <div class="pricing-col price">0 دينار</div>
+                </div>
+                
+                <div class="pricing-row">
+                    <div class="pricing-col distance">5-10 كم</div>
+                    <div class="pricing-col price">0 دينار</div>
+                    <div class="pricing-col price">0 دينار</div>
+                    <div class="pricing-col price">0 دينار</div>
+                </div>
+                
+                <div class="pricing-row">
+                    <div class="pricing-col distance">10-20 كم</div>
+                    <div class="pricing-col price">0 دينار</div>
+                    <div class="pricing-col price">0 دينار</div>
+                    <div class="pricing-col price">0 دينار</div>
+                </div>
+                
+                <div class="pricing-row">
+                    <div class="pricing-col distance">أكثر من 20 كم</div>
+                    <div class="pricing-col price">0 دينار</div>
+                    <div class="pricing-col price">0 دينار</div>
+                    <div class="pricing-col price">0 دينار</div>
+                </div>
+            </div>
+            
+            <div class="pricing-notes">
+                <div class="note">
+                    <i class="fas fa-info-circle"></i>
+                    <span>الأسعار شاملة الضريبة</span>
+                </div>
+                <div class="note">
+                    <i class="fas fa-gift"></i>
+                    <span>خصم 20% للطلبات الأولى</span>
+                </div>
+                <div class="note">
+                    <i class="fas fa-star"></i>
+                    <span>خصومات خاصة للعملاء المميزين</span>
+                </div>
+            </div>
+        </div>
+0    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">كيف يعمل الموقع</h2>
+                <p class="section-subtitle">خطوات بسيطة للحصول على خدمة التوصيل</p>
+            </div>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="step-title">اطلب عبر الموقع</h3>
+                    <p class="step-description">اختر الخدمة المطلوبة وحدد موقعك</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="step-title">نجد أقرب مندوب</h3>
+                    <p class="step-description">نظامنا الذكي يختار أفضل مندوب متاح</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3 class="step-title">تتبع الطلب</h3>
+                    <p class="step-description">راقب موقع المندوب في الوقت الفعلي</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="step-title">استلم طلبك</h3>
+                    <p class="step-description">احصل على طلبك في الوقت المحدد</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">جاهز لتجربة خدمة التوصيل؟</h2>
+                <p class="cta-subtitle">انضم إلى آلاف العملاء الراضين واطلب أول خدمة توصيل الآن</p>
+                <div class="cta-buttons">
+                    <a href="index.html#chat" class="cta-btn primary">اطلب الآن</a>
+                    <a href="login.html" class="cta-btn secondary">إنشاء حساب</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-wind"></i>
+                        <span>رياح</span>
+                    </div>
+                    <p class="footer-description">
+                        خدمة توصيل موثوقة وسريعة في جميع أنحاء ليبيا. نحن هنا لنجعل حياتك أسهل.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">خدماتنا</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">توصيل الطعام</a></li>
+                        <li><a href="#">توصيل التسوق</a></li>
+                        <li><a href="#">توصيل الأدوية</a></li>
+                        <li><a href="#">توصيل الهدايا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">الدعم</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">مركز المساعدة</a></li>
+                        <li><a href="#">اتصل بنا</a></li>
+                        <li><a href="#">الشروط والأحكام</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">تواصل معنا</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+218 91 318 4249 - +218 92 055 1158</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>bbmw0757@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>طرابلس، ليبيا</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 رياح. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="services.js"></script>
+</body>
+</html>

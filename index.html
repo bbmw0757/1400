@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رياح - خدمة توصيل الطلبات</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-wind"></i>
+                    <span>رياح</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="#order">إرسال طلب</a></li>
+                    <li><a href="orders.html">طلباتي</a></li>
+                    <li><a href="#about">من نحن</a></li>
+                    <li><a href="login.html" class="login-btn">تسجيل الدخول</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">مرحباً بك في <span class="brand">رياح</span></h1>
+                <p class="hero-subtitle">خدمة توصيل سريعة وموثوقة في ليبيا</p>
+                <p class="hero-description">نوصل طلباتك بسرعة البرق مع أفضل خدمة عملاء</p>
+                <div class="hero-buttons">
+                    <a href="#order" class="btn btn-primary">اطلب الآن</a>
+                    <a href="services.html" class="btn btn-secondary">تعرف على خدماتنا</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="delivery-animation">
+                    <i class="fas fa-motorcycle"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">خدماتنا</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>توصيل الطعام</h3>
+                    <p>نوصل لك أشهى الأطباق من أفضل المطاعم في المدينة</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3>توصيل التسوق</h3>
+                    <p>نشتري لك ما تحتاجه من المتاجر والأسواق</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3>توصيل الأدوية</h3>
+                    <p>نوصل الأدوية والمستلزمات الطبية بسرعة وأمان</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>توصيل الهدايا</h3>
+                    <p>نوصل هداياك للأشخاص المهمين في حياتك</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order-section">
+        <div class="container">
+            <h2 class="section-title">أرسل طلبك الآن</h2>
+            <div class="order-container">
+                <div class="order-form">
+                    <div class="form-group">
+                        <label for="orderText">تفاصيل الطلب</label>
+                        <textarea id="orderText" placeholder="اكتب تفاصيل طلبك هنا... مثال: أريد طلب بيتزا مارجريتا من مطعم النخيل، العنوان: شارع الجمهورية، رقم الهاتف: 091234567"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerName">الاسم</label>
+                        <input type="text" id="customerName" placeholder="اسمك الكامل">
+                    </div>
+                    <div class="form-group">
+                        <label for="customerPhone">رقم الهاتف</label>
+                        <input type="tel" id="customerPhone" placeholder="091234567">
+                    </div>
+                    <div class="form-group">
+                        <label for="customerAddress">العنوان</label>
+                        <input type="text" id="customerAddress" placeholder="عنوان التوصيل">
+                    </div>
+                    <button id="submitOrder" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        إرسال الطلب
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>من نحن</h2>
+                    <p>رياح هي شركة ليبية رائدة في مجال خدمات التوصيل، نسعى لتقديم أفضل خدمة توصيل سريعة وموثوقة في جميع أنحاء ليبيا.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <span>توصيل سريع</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>آمن وموثوق</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-headset"></i>
+                            <span>دعم 24/7</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-graphic">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-wind"></i>
+                        <span>رياح</span>
+                    </div>
+                    <p>خدمة توصيل سريعة وموثوقة في ليبيا</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="services.html">الخدمات</a></li>
+                        <li><a href="#order">إرسال طلب</a></li>
+                        <li><a href="orders.html">طلباتي</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +218 91 234 5678</p>
+                        <p><i class="fas fa-envelope"></i> info@riyah.ly</p>
+                        <p><i class="fas fa-map-marker-alt"></i> طرابلس، ليبيا</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 رياح. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة تحكم الإدارة - رياح</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="admin.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-wind"></i>
+                    <span>رياح</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="admin.html" class="active">لوحة التحكم</a></li>
+                    <li><a href="#" id="logout-btn">تسجيل الخروج</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Admin Dashboard -->
+    <main class="admin-dashboard">
+        <div class="dashboard-container">
+            <div class="dashboard-header">
+                <h1>لوحة تحكم الإدارة</h1>
+                <p id="admin-welcome">مرحباً، <span id="admin-name">المدير</span></p>
+            </div>
+
+            <div class="dashboard-stats">
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <h3>العملاء</h3>
+                    <p id="customers-count">0</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h3>الطلبات</h3>
+                    <p id="orders-count">0</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-motorcycle"></i>
+                    <h3>الموصلين</h3>
+                    <p id="couriers-count">0</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>قيد الانتظار</h3>
+                    <p id="pending-count">0</p>
+                </div>
+            </div>
+
+            <div class="dashboard-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="orders">الطلبات</button>
+                    <button class="tab-btn" data-tab="customers">العملاء</button>
+                    <button class="tab-btn" data-tab="couriers">الموصلين</button>
+                </div>
+
+                <!-- Orders Tab -->
+                <div class="tab-content active" id="orders-tab">
+                    <div class="tab-header">
+                        <h2>إدارة الطلبات</h2>
+                        <div class="filter-controls">
+                            <select id="order-status-filter">
+                                <option value="all">جميع الحالات</option>
+                                <option value="pending">قيد الانتظار</option>
+                                <option value="processing">قيد التجهيز</option>
+                                <option value="out_for_delivery">قيد التوصيل</option>
+                                <option value="delivered">تم التوصيل</option>
+                                <option value="cancelled">ملغي</option>
+                            </select>
+                            <button id="refresh-orders" class="btn btn-secondary"><i class="fas fa-sync"></i> تحديث</button>
+                        </div>
+                    </div>
+                    <div class="data-table-container">
+                        <table class="data-table" id="orders-table">
+                            <thead>
+                                <tr>
+                                    <th>رقم الطلب</th>
+                                    <th>اسم العميل</th>
+                                    <th>رقم الهاتف</th>
+                                    <th>العنوان</th>
+                                    <th>التفاصيل</th>
+                                    <th>الحالة</th>
+                                    <th>الموصل</th>
+                                    <th>التاريخ</th>
+                                    <th>الإجراءات</th>
+                                </tr>
+                            </thead>
+                            <tbody id="orders-list">
+                                <!-- سيتم ملء هذا الجزء بواسطة JavaScript -->
+                            </tbody>
+                        </table>
+                        <div id="orders-empty" class="empty-state">
+                            <i class="fas fa-shopping-cart"></i>
+                            <p>لا توجد طلبات حالياً</p>
+                        </div>
+                        <div id="orders-loading" class="loading-spinner">
+                            <div class="spinner"></div>
+                            <p>جاري تحميل الطلبات...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Customers Tab -->
+                <div class="tab-content" id="customers-tab">
+                    <div class="tab-header">
+                        <h2>إدارة العملاء</h2>
+                        <div class="filter-controls">
+                            <input type="text" id="customer-search" placeholder="بحث عن عميل..." class="search-input">
+                            <button id="refresh-customers" class="btn btn-secondary"><i class="fas fa-sync"></i> تحديث</button>
+                        </div>
+                    </div>
+                    <div class="data-table-container">
+                        <table class="data-table" id="customers-table">
+                            <thead>
+                                <tr>
+                                    <th>رقم العميل</th>
+                                    <th>الاسم</th>
+                                    <th>البريد الإلكتروني</th>
+                                    <th>رقم الهاتف</th>
+                                    <th>العنوان</th>
+                                    <th>تاريخ التسجيل</th>
+                                    <th>الإجراءات</th>
+                                </tr>
+                            </thead>
+                            <tbody id="customers-list">
+                                <!-- سيتم ملء هذا الجزء بواسطة JavaScript -->
+                            </tbody>
+                        </table>
+                        <div id="customers-empty" class="empty-state">
+                            <i class="fas fa-users"></i>
+                            <p>لا يوجد عملاء حالياً</p>
+                        </div>
+                        <div id="customers-loading" class="loading-spinner">
+                            <div class="spinner"></div>
+                            <p>جاري تحميل العملاء...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Couriers Tab -->
+                <div class="tab-content" id="couriers-tab">
+                    <div class="tab-header">
+                        <h2>إدارة الموصلين</h2>
+                        <div class="filter-controls">
+                            <select id="courier-status-filter">
+                                <option value="all">جميع الحالات</option>
+                                <option value="available">متاح</option>
+                                <option value="busy">مشغول</option>
+                                <option value="offline">غير متصل</option>
+                            </select>
+                            <button id="add-courier" class="btn btn-primary"><i class="fas fa-plus"></i> إضافة موصل</button>
+                            <button id="refresh-couriers" class="btn btn-secondary"><i class="fas fa-sync"></i> تحديث</button>
+                        </div>
+                    </div>
+                    <div class="data-table-container">
+                        <table class="data-table" id="couriers-table">
+                            <thead>
+                                <tr>
+                                    <th>رقم الموصل</th>
+                                    <th>الاسم</th>
+                                    <th>رقم الهاتف</th>
+                                    <th>البريد الإلكتروني</th>
+                                    <th>نوع المركبة</th>
+                                    <th>رقم الرخصة</th>
+                                    <th>الحالة</th>
+                                    <th>التقييم</th>
+                                    <th>عدد التوصيلات</th>
+                                    <th>الإجراءات</th>
+                                </tr>
+                            </thead>
+                            <tbody id="couriers-list">
+                                <!-- سيتم ملء هذا الجزء بواسطة JavaScript -->
+                            </tbody>
+                        </table>
+                        <div id="couriers-empty" class="empty-state">
+                            <i class="fas fa-motorcycle"></i>
+                            <p>لا يوجد موصلين حالياً</p>
+                        </div>
+                        <div id="couriers-loading" class="loading-spinner">
+                            <div class="spinner"></div>
+                            <p>جاري تحميل الموصلين...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modals -->
+    <!-- Modal: Add/Edit Courier -->
+    <div class="modal" id="courier-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="courier-modal-title">إضافة موصل جديد</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="courier-form">
+                    <input type="hidden" id="courier-id">
+                    <div class="form-group">
+                        <label for="courier-name">الاسم</label>
+                        <input type="text" id="courier-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="courier-phone">رقم الهاتف</label>
+                        <input type="tel" id="courier-phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="courier-email">البريد الإلكتروني</label>
+                        <input type="email" id="courier-email">
+                    </div>
+                    <div class="form-group">
+                        <label for="courier-vehicle">نوع المركبة</label>
+                        <select id="courier-vehicle">
+                            <option value="motorcycle">دراجة نارية</option>
+                            <option value="car">سيارة</option>
+                            <option value="bicycle">دراجة هوائية</option>
+                            <option value="van">شاحنة صغيرة</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="courier-license">رقم الرخصة</label>
+                        <input type="text" id="courier-license">
+                    </div>
+                    <div class="form-group">
+                        <label for="courier-status">الحالة</label>
+                        <select id="courier-status">
+                            <option value="available">متاح</option>
+                            <option value="busy">مشغول</option>
+                            <option value="offline">غير متصل</option>
+                        </select>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">حفظ</button>
+                        <button type="button" class="btn btn-secondary close-modal">إلغاء</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Order Details -->
+    <div class="modal" id="order-details-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>تفاصيل الطلب <span id="order-id-display"></span></h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="order-details-container">
+                    <div class="order-info">
+                        <h3>معلومات الطلب</h3>
+                        <p><strong>رقم الطلب:</strong> <span id="detail-order-id"></span></p>
+                        <p><strong>تاريخ الطلب:</strong> <span id="detail-order-date"></span></p>
+                        <p><strong>الحالة:</strong> <span id="detail-order-status"></span></p>
+                    </div>
+                    <div class="customer-info">
+                        <h3>معلومات العميل</h3>
+                        <p><strong>الاسم:</strong> <span id="detail-customer-name"></span></p>
+                        <p><strong>رقم الهاتف:</strong> <span id="detail-customer-phone"></span></p>
+                        <p><strong>العنوان:</strong> <span id="detail-customer-address"></span></p>
+                    </div>
+                    <div class="order-items">
+                        <h3>تفاصيل الطلب</h3>
+                        <p id="detail-order-details"></p>
+                    </div>
+                    <div class="delivery-info">
+                        <h3>معلومات التوصيل</h3>
+                        <div id="delivery-info-content">
+                            <p><strong>الموصل:</strong> <span id="detail-courier-name">لم يتم تعيين موصل</span></p>
+                            <div class="form-group">
+                                <label for="assign-courier">تعيين موصل:</label>
+                                <select id="assign-courier">
+                                    <option value="">اختر موصل...</option>
+                                    <!-- سيتم ملء هذا الجزء بواسطة JavaScript -->
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-actions">
+                        <h3>تحديث الحالة</h3>
+                        <div class="status-buttons">
+                            <button class="btn status-btn" data-status="pending">قيد الانتظار</button>
+                            <button class="btn status-btn" data-status="processing">قيد التجهيز</button>
+                            <button class="btn status-btn" data-status="out_for_delivery">قيد التوصيل</button>
+                            <button class="btn status-btn" data-status="delivered">تم التوصيل</button>
+                            <button class="btn status-btn" data-status="cancelled">إلغاء الطلب</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Login -->
+    <div class="modal" id="login-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>تسجيل دخول المدير</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="admin-login-form">
+                    <div class="form-group">
+                        <label for="admin-username">اسم المستخدم</label>
+                        <input type="text" id="admin-username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="admin-password">كلمة المرور</label>
+                        <input type="password" id="admin-password" required>
+                    </div>
+                    <div id="login-error" class="error-message"></div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">تسجيل الدخول</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <div class="notification-content">
+            <i class="notification-icon"></i>
+            <p class="notification-message"></p>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
